@@ -30,6 +30,7 @@ public class Book {
     private Boolean available = true;
      
     private String exampleGit;
+    private String exampleGitBranch;
     // Default Constructor
     public Book() {
     }

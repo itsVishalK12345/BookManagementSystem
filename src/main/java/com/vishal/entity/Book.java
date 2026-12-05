@@ -28,7 +28,8 @@ public class Book {
     private String category;
 
     private Boolean available = true;
-
+     
+    private String exampleGit;
     // Default Constructor
     public Book() {
     }

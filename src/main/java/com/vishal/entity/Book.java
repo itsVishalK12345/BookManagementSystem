@@ -35,7 +35,7 @@ public class Book {
     private String exampleGitChangeMstCategory;
 
     private String exampleGitFeatureAuthor;
-
+    private String exampleGitFeatureLogingBranchCreate;
     // Default Constructor
     public Book() {
     }
